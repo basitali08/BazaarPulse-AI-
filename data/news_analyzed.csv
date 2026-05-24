@@ -1,0 +1,501 @@
+date,headline,city,province,commodity,sentiment_score,sentiment_label,supply_disruption,price_shock,inflation,government_action,crisis,negativity_score
+2024-09-27,Wheat prices surge 33% in Faisalabad as supply chain disrupted by heavy rains,Faisalabad,Punjab,Potatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2024-05-01,Government announces subsidy on Chicken for low-income households,Sukkur,Unknown,Chicken,2,positive,0,0,0,1,0,0.0
+2025-04-03,Cooking Oil rates drop as new crop arrives in Islamabad markets,Islamabad,ICT,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2025-10-23,Flood emergency declared in Sindh: Onions prices expected to rise,Hyderabad,Sindh,Onions,-2,negative,1,0,0,0,1,1.0
+2025-05-06,Transport strike in Quetta causes 28% spike in vegetable prices,Quetta,Balochistan,Rice,-2,negative,1,1,0,0,0,1.0
+2024-06-09,CPI inflation reaches 6% as food prices continue upward trend,Gujranwala,Unknown,Tomatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2026-01-17,Pakistan imports Eggs to stabilize domestic prices,Mirpur Khas,Unknown,Eggs,2,positive,0,0,0,1,0,0.0
+2025-05-25,Wheat shortage fears grip Abbottabad ahead of Ramadan,Abbottabad,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2026-03-29,Petrol price hike to impact transportation costs for Sugar,Swat,Unknown,Sugar,0,neutral,0,0,1,0,0,0.0
+2024-06-15, bumper crop of Onions predicted this season,Faisalabad,Punjab,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-08-29,Protests erupt in Lahore over rising Potatoes prices,Lahore,Punjab,Potatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-12-05,World Bank warns of food insecurity risk in Unknown,Swat,Unknown,Milk,0,neutral,0,0,0,0,0,0.0
+2024-02-04,Cooking Oil prices fall 12% after government intervention,Mirpur Khas,Unknown,Cooking Oil,1,slightly_positive,0,0,0,1,0,0.0
+2025-01-24,Drought conditions threaten Wheat yield in Unknown,Gujranwala,Unknown,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2025-04-21,"Heatwave damages Eggs crop, prices may rise",Multan,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2025-07-09,Wheat prices surge 30% in Gwadar as supply chain disrupted by heavy rains,Gwadar,Unknown,Rice,-1,slightly_negative,1,1,0,0,0,0.5
+2026-03-26,Government announces subsidy on Eggs for low-income households,Lahore,Punjab,Eggs,2,positive,0,0,0,1,0,0.0
+2025-12-27,Chicken rates drop as new crop arrives in Gwadar markets,Gwadar,Unknown,Chicken,1,slightly_positive,0,0,0,0,0,0.0
+2024-12-03,Flood emergency declared in Unknown: Milk prices expected to rise,Mirpur Khas,Unknown,Milk,-2,negative,1,0,0,0,1,1.0
+2024-08-04,Transport strike in Gwadar causes 28% spike in vegetable prices,Gwadar,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2026-03-23,CPI inflation reaches 33% as food prices continue upward trend,Mirpur Khas,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2024-12-09,Pakistan imports Milk to stabilize domestic prices,Karachi,Sindh,Milk,2,positive,0,0,0,1,0,0.0
+2024-05-18,Chicken shortage fears grip Karachi ahead of Ramadan,Karachi,Sindh,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2025-02-22,Petrol price hike to impact transportation costs for Wheat,Islamabad,ICT,Wheat,0,neutral,0,0,1,0,0,0.0
+2024-05-14, bumper crop of Onions predicted this season,Karachi,Sindh,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-02-02,Protests erupt in Abbottabad over rising Chicken prices,Abbottabad,Unknown,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2025-12-28,World Bank warns of food insecurity risk in Unknown,Turbat,Unknown,Cooking Oil,0,neutral,0,0,0,0,0,0.0
+2025-06-30,Sugar prices fall 26% after government intervention,Quetta,Balochistan,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2026-02-07,Drought conditions threaten Sugar yield in Sindh,Karachi,Sindh,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2026-03-05,"Heatwave damages Eggs crop, prices may rise",Quetta,Balochistan,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2025-11-21,Wheat prices surge 17% in Abbottabad as supply chain disrupted by heavy rains,Abbottabad,Unknown,Eggs,-1,slightly_negative,1,1,0,0,0,0.5
+2025-04-29,Government announces subsidy on Cooking Oil for low-income households,Gwadar,Unknown,Cooking Oil,2,positive,0,0,0,1,0,0.0
+2024-06-19,Cooking Oil rates drop as new crop arrives in Faisalabad markets,Faisalabad,Punjab,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2025-11-29,Flood emergency declared in Unknown: Potatoes prices expected to rise,Rawalpindi,Unknown,Potatoes,-2,negative,1,0,0,0,1,1.0
+2025-07-31,Transport strike in Islamabad causes 32% spike in vegetable prices,Islamabad,ICT,Tomatoes,-2,negative,1,1,0,0,0,1.0
+2024-11-26,CPI inflation reaches 10% as food prices continue upward trend,Swat,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2024-08-18,Pakistan imports Eggs to stabilize domestic prices,Turbat,Unknown,Eggs,2,positive,0,0,0,1,0,0.0
+2024-10-09,Wheat shortage fears grip Gujranwala ahead of Ramadan,Gujranwala,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2024-09-15,Petrol price hike to impact transportation costs for Milk,Gujranwala,Unknown,Milk,0,neutral,0,0,1,0,0,0.0
+2025-02-14, bumper crop of Tomatoes predicted this season,Faisalabad,Punjab,Tomatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-08-21,Protests erupt in Abbottabad over rising Onions prices,Abbottabad,Unknown,Onions,-1,slightly_negative,1,0,0,0,0,0.5
+2025-01-08,World Bank warns of food insecurity risk in Unknown,Mirpur Khas,Unknown,Chicken,0,neutral,0,0,0,0,0,0.0
+2025-05-24,Chicken prices fall 16% after government intervention,Turbat,Unknown,Chicken,1,slightly_positive,0,0,0,1,0,0.0
+2025-09-04,Drought conditions threaten Rice yield in Punjab,Faisalabad,Punjab,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-04-22,"Heatwave damages Chicken crop, prices may rise",Karachi,Sindh,Chicken,-1,slightly_negative,0,0,0,0,0,0.5
+2025-07-19,Wheat prices surge 32% in Lahore as supply chain disrupted by heavy rains,Lahore,Punjab,Rice,-1,slightly_negative,1,1,0,0,0,0.5
+2025-01-19,Government announces subsidy on Onions for low-income households,Faisalabad,Punjab,Onions,2,positive,0,0,0,1,0,0.0
+2025-11-02,Rice rates drop as new crop arrives in Islamabad markets,Islamabad,ICT,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2024-07-21,Flood emergency declared in Punjab: Cooking Oil prices expected to rise,Multan,Punjab,Cooking Oil,-2,negative,1,0,0,0,1,1.0
+2026-04-16,Transport strike in Hyderabad causes 28% spike in vegetable prices,Hyderabad,Sindh,Wheat,-2,negative,1,1,0,0,0,1.0
+2025-05-25,CPI inflation reaches 10% as food prices continue upward trend,Peshawar,KPK,Rice,-1,slightly_negative,0,0,1,0,0,0.5
+2024-11-21,Pakistan imports Wheat to stabilize domestic prices,Turbat,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2025-02-06,Sugar shortage fears grip Turbat ahead of Ramadan,Turbat,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2026-03-30,Petrol price hike to impact transportation costs for Sugar,Swat,Unknown,Sugar,0,neutral,0,0,1,0,0,0.0
+2025-10-02, bumper crop of Wheat predicted this season,Abbottabad,Unknown,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2024-05-30,Protests erupt in Sukkur over rising Milk prices,Sukkur,Unknown,Milk,-1,slightly_negative,1,0,0,0,0,0.5
+2026-02-02,World Bank warns of food insecurity risk in Unknown,Gwadar,Unknown,Eggs,0,neutral,0,0,0,0,0,0.0
+2024-10-30,Eggs prices fall 6% after government intervention,Turbat,Unknown,Eggs,1,slightly_positive,0,0,0,1,0,0.0
+2024-01-09,Drought conditions threaten Onions yield in Unknown,Gujranwala,Unknown,Onions,-1,slightly_negative,0,0,0,0,0,0.5
+2025-02-07,"Heatwave damages Sugar crop, prices may rise",Abbottabad,Unknown,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2025-09-19,Wheat prices surge 37% in Hyderabad as supply chain disrupted by heavy rains,Hyderabad,Sindh,Tomatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2024-04-13,Government announces subsidy on Wheat for low-income households,Sukkur,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2024-04-08,Sugar rates drop as new crop arrives in Peshawar markets,Peshawar,KPK,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2026-04-01,Flood emergency declared in Unknown: Rice prices expected to rise,Abbottabad,Unknown,Rice,-2,negative,1,0,0,0,1,1.0
+2025-08-02,Transport strike in Islamabad causes 37% spike in vegetable prices,Islamabad,ICT,Milk,-2,negative,1,1,0,0,0,1.0
+2024-07-13,CPI inflation reaches 24% as food prices continue upward trend,Karachi,Sindh,Onions,-1,slightly_negative,0,0,1,0,0,0.5
+2025-04-14,Pakistan imports Wheat to stabilize domestic prices,Karachi,Sindh,Wheat,2,positive,0,0,0,1,0,0.0
+2024-08-17,Tomatoes shortage fears grip Faisalabad ahead of Ramadan,Faisalabad,Punjab,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-01-27,Petrol price hike to impact transportation costs for Sugar,Rawalpindi,Unknown,Sugar,0,neutral,0,0,1,0,0,0.0
+2025-08-31, bumper crop of Onions predicted this season,Lahore,Punjab,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2026-03-26,Protests erupt in Mirpur Khas over rising Wheat prices,Mirpur Khas,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2025-05-26,World Bank warns of food insecurity risk in ICT,Islamabad,ICT,Potatoes,0,neutral,0,0,0,0,0,0.0
+2024-04-08,Onions prices fall 10% after government intervention,Karachi,Sindh,Onions,1,slightly_positive,0,0,0,1,0,0.0
+2025-05-11,Drought conditions threaten Milk yield in Unknown,Mirpur Khas,Unknown,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2025-11-30,"Heatwave damages Onions crop, prices may rise",Gujranwala,Unknown,Onions,-1,slightly_negative,0,0,0,0,0,0.5
+2024-06-09,Wheat prices surge 25% in Karachi as supply chain disrupted by heavy rains,Karachi,Sindh,Potatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2026-01-04,Government announces subsidy on Sugar for low-income households,Turbat,Unknown,Sugar,2,positive,0,0,0,1,0,0.0
+2025-11-16,Eggs rates drop as new crop arrives in Multan markets,Multan,Punjab,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2026-05-03,Flood emergency declared in Sindh: Rice prices expected to rise,Hyderabad,Sindh,Rice,-2,negative,1,0,0,0,1,1.0
+2025-05-04,Transport strike in Faisalabad causes 31% spike in vegetable prices,Faisalabad,Punjab,Rice,-2,negative,1,1,0,0,0,1.0
+2025-01-27,CPI inflation reaches 21% as food prices continue upward trend,Lahore,Punjab,Eggs,-1,slightly_negative,0,0,1,0,0,0.5
+2026-01-28,Pakistan imports Tomatoes to stabilize domestic prices,Sukkur,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2026-04-07,Sugar shortage fears grip Swat ahead of Ramadan,Swat,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2026-02-14,Petrol price hike to impact transportation costs for Cooking Oil,Swat,Unknown,Cooking Oil,0,neutral,0,0,1,0,0,0.0
+2024-05-22, bumper crop of Sugar predicted this season,Turbat,Unknown,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2026-05-03,Protests erupt in Mirpur Khas over rising Rice prices,Mirpur Khas,Unknown,Rice,-1,slightly_negative,1,0,0,0,0,0.5
+2025-07-23,World Bank warns of food insecurity risk in ICT,Islamabad,ICT,Milk,0,neutral,0,0,0,0,0,0.0
+2026-02-21,Wheat prices fall 10% after government intervention,Multan,Punjab,Wheat,1,slightly_positive,0,0,0,1,0,0.0
+2025-07-25,Drought conditions threaten Onions yield in Punjab,Multan,Punjab,Onions,-1,slightly_negative,0,0,0,0,0,0.5
+2024-12-15,"Heatwave damages Onions crop, prices may rise",Mirpur Khas,Unknown,Onions,-1,slightly_negative,0,0,0,0,0,0.5
+2024-09-25,Wheat prices surge 20% in Gwadar as supply chain disrupted by heavy rains,Gwadar,Unknown,Sugar,-1,slightly_negative,1,1,0,0,0,0.5
+2025-10-18,Government announces subsidy on Eggs for low-income households,Lahore,Punjab,Eggs,2,positive,0,0,0,1,0,0.0
+2024-02-27,Sugar rates drop as new crop arrives in Hyderabad markets,Hyderabad,Sindh,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2026-04-09,Flood emergency declared in Punjab: Eggs prices expected to rise,Faisalabad,Punjab,Eggs,-2,negative,1,0,0,0,1,1.0
+2025-10-02,Transport strike in Faisalabad causes 16% spike in vegetable prices,Faisalabad,Punjab,Milk,-2,negative,1,1,0,0,0,1.0
+2026-03-12,CPI inflation reaches 5% as food prices continue upward trend,Swat,Unknown,Eggs,-1,slightly_negative,0,0,1,0,0,0.5
+2024-09-28,Pakistan imports Tomatoes to stabilize domestic prices,Turbat,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2026-05-10,Cooking Oil shortage fears grip Rawalpindi ahead of Ramadan,Rawalpindi,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-10-17,Petrol price hike to impact transportation costs for Sugar,Faisalabad,Punjab,Sugar,0,neutral,0,0,1,0,0,0.0
+2025-11-27, bumper crop of Onions predicted this season,Islamabad,ICT,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2025-03-28,Protests erupt in Rawalpindi over rising Onions prices,Rawalpindi,Unknown,Onions,-1,slightly_negative,1,0,0,0,0,0.5
+2025-07-04,World Bank warns of food insecurity risk in Unknown,Mirpur Khas,Unknown,Eggs,0,neutral,0,0,0,0,0,0.0
+2024-12-22,Wheat prices fall 34% after government intervention,Peshawar,KPK,Wheat,1,slightly_positive,0,0,0,1,0,0.0
+2026-04-16,Drought conditions threaten Eggs yield in Punjab,Faisalabad,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2026-01-31,"Heatwave damages Rice crop, prices may rise",Peshawar,KPK,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2026-02-07,Wheat prices surge 36% in Islamabad as supply chain disrupted by heavy rains,Islamabad,ICT,Eggs,-1,slightly_negative,1,1,0,0,0,0.5
+2024-09-14,Government announces subsidy on Onions for low-income households,Hyderabad,Sindh,Onions,2,positive,0,0,0,1,0,0.0
+2025-11-20,Potatoes rates drop as new crop arrives in Karachi markets,Karachi,Sindh,Potatoes,1,slightly_positive,0,0,0,0,0,0.0
+2025-11-21,Flood emergency declared in ICT: Wheat prices expected to rise,Islamabad,ICT,Wheat,-2,negative,1,0,0,0,1,1.0
+2026-04-14,Transport strike in Sukkur causes 16% spike in vegetable prices,Sukkur,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2025-07-09,CPI inflation reaches 14% as food prices continue upward trend,Karachi,Sindh,Wheat,-1,slightly_negative,0,0,1,0,0,0.5
+2026-04-28,Pakistan imports Rice to stabilize domestic prices,Rawalpindi,Unknown,Rice,2,positive,0,0,0,1,0,0.0
+2025-08-24,Chicken shortage fears grip Swat ahead of Ramadan,Swat,Unknown,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2025-05-15,Petrol price hike to impact transportation costs for Rice,Gujranwala,Unknown,Rice,0,neutral,0,0,1,0,0,0.0
+2024-10-03, bumper crop of Chicken predicted this season,Lahore,Punjab,Chicken,1,slightly_positive,0,0,0,0,0,0.0
+2025-04-01,Protests erupt in Rawalpindi over rising Milk prices,Rawalpindi,Unknown,Milk,-1,slightly_negative,1,0,0,0,0,0.5
+2024-04-05,World Bank warns of food insecurity risk in Sindh,Hyderabad,Sindh,Sugar,0,neutral,0,0,0,0,0,0.0
+2024-02-06,Cooking Oil prices fall 36% after government intervention,Hyderabad,Sindh,Cooking Oil,1,slightly_positive,0,0,0,1,0,0.0
+2024-08-04,Drought conditions threaten Wheat yield in Unknown,Mirpur Khas,Unknown,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-02,"Heatwave damages Milk crop, prices may rise",Islamabad,ICT,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2025-01-31,Wheat prices surge 26% in Peshawar as supply chain disrupted by heavy rains,Peshawar,KPK,Milk,-1,slightly_negative,1,1,0,0,0,0.5
+2024-08-20,Government announces subsidy on Sugar for low-income households,Sukkur,Unknown,Sugar,2,positive,0,0,0,1,0,0.0
+2026-03-06,Milk rates drop as new crop arrives in Islamabad markets,Islamabad,ICT,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2025-01-01,Flood emergency declared in Unknown: Potatoes prices expected to rise,Gujranwala,Unknown,Potatoes,-2,negative,1,0,0,0,1,1.0
+2024-04-08,Transport strike in Turbat causes 9% spike in vegetable prices,Turbat,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2024-05-30,CPI inflation reaches 25% as food prices continue upward trend,Mirpur Khas,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2025-09-25,Pakistan imports Milk to stabilize domestic prices,Turbat,Unknown,Milk,2,positive,0,0,0,1,0,0.0
+2024-08-22,Sugar shortage fears grip Quetta ahead of Ramadan,Quetta,Balochistan,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-03-14,Petrol price hike to impact transportation costs for Rice,Sukkur,Unknown,Rice,0,neutral,0,0,1,0,0,0.0
+2024-06-22, bumper crop of Wheat predicted this season,Swat,Unknown,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2026-03-05,Protests erupt in Rawalpindi over rising Chicken prices,Rawalpindi,Unknown,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2024-06-13,World Bank warns of food insecurity risk in Unknown,Swat,Unknown,Rice,0,neutral,0,0,0,0,0,0.0
+2025-05-10,Sugar prices fall 12% after government intervention,Multan,Punjab,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2025-05-25,Drought conditions threaten Wheat yield in Unknown,Rawalpindi,Unknown,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2024-09-08,"Heatwave damages Milk crop, prices may rise",Faisalabad,Punjab,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2025-12-14,Wheat prices surge 31% in Gwadar as supply chain disrupted by heavy rains,Gwadar,Unknown,Sugar,-1,slightly_negative,1,1,0,0,0,0.5
+2025-10-14,Government announces subsidy on Sugar for low-income households,Swat,Unknown,Sugar,2,positive,0,0,0,1,0,0.0
+2025-04-20,Eggs rates drop as new crop arrives in Lahore markets,Lahore,Punjab,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2024-12-13,Flood emergency declared in Sindh: Milk prices expected to rise,Hyderabad,Sindh,Milk,-2,negative,1,0,0,0,1,1.0
+2026-04-03,Transport strike in Gujranwala causes 29% spike in vegetable prices,Gujranwala,Unknown,Milk,-2,negative,1,1,0,0,0,1.0
+2025-07-09,CPI inflation reaches 10% as food prices continue upward trend,Karachi,Sindh,Tomatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2024-07-31,Pakistan imports Onions to stabilize domestic prices,Rawalpindi,Unknown,Onions,2,positive,0,0,0,1,0,0.0
+2025-06-15,Onions shortage fears grip Sukkur ahead of Ramadan,Sukkur,Unknown,Onions,-1,slightly_negative,1,0,0,0,0,0.5
+2025-02-18,Petrol price hike to impact transportation costs for Rice,Abbottabad,Unknown,Rice,0,neutral,0,0,1,0,0,0.0
+2025-10-17, bumper crop of Onions predicted this season,Karachi,Sindh,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2026-01-05,Protests erupt in Faisalabad over rising Milk prices,Faisalabad,Punjab,Milk,-1,slightly_negative,1,0,0,0,0,0.5
+2024-01-08,World Bank warns of food insecurity risk in Unknown,Turbat,Unknown,Chicken,0,neutral,0,0,0,0,0,0.0
+2025-10-09,Potatoes prices fall 30% after government intervention,Swat,Unknown,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2024-02-10,Drought conditions threaten Rice yield in Unknown,Swat,Unknown,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2025-12-24,"Heatwave damages Tomatoes crop, prices may rise",Peshawar,KPK,Tomatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-08-16,Wheat prices surge 10% in Rawalpindi as supply chain disrupted by heavy rains,Rawalpindi,Unknown,Sugar,-1,slightly_negative,1,1,0,0,0,0.5
+2024-01-10,Government announces subsidy on Onions for low-income households,Islamabad,ICT,Onions,2,positive,0,0,0,1,0,0.0
+2024-04-28,Rice rates drop as new crop arrives in Hyderabad markets,Hyderabad,Sindh,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2024-08-11,Flood emergency declared in Sindh: Wheat prices expected to rise,Hyderabad,Sindh,Wheat,-2,negative,1,0,0,0,1,1.0
+2026-05-02,Transport strike in Gwadar causes 15% spike in vegetable prices,Gwadar,Unknown,Wheat,-2,negative,1,1,0,0,0,1.0
+2026-03-05,CPI inflation reaches 26% as food prices continue upward trend,Swat,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2024-04-08,Pakistan imports Wheat to stabilize domestic prices,Karachi,Sindh,Wheat,2,positive,0,0,0,1,0,0.0
+2025-06-01,Wheat shortage fears grip Gwadar ahead of Ramadan,Gwadar,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2025-10-06,Petrol price hike to impact transportation costs for Wheat,Mirpur Khas,Unknown,Wheat,0,neutral,0,0,1,0,0,0.0
+2025-07-18, bumper crop of Sugar predicted this season,Multan,Punjab,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2024-05-24,Protests erupt in Quetta over rising Eggs prices,Quetta,Balochistan,Eggs,-1,slightly_negative,1,0,0,0,0,0.5
+2025-11-15,World Bank warns of food insecurity risk in Balochistan,Quetta,Balochistan,Milk,0,neutral,0,0,0,0,0,0.0
+2025-05-02,Potatoes prices fall 5% after government intervention,Rawalpindi,Unknown,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2024-03-12,Drought conditions threaten Rice yield in Unknown,Turbat,Unknown,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-04-27,"Heatwave damages Eggs crop, prices may rise",Faisalabad,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2024-02-23,Wheat prices surge 16% in Islamabad as supply chain disrupted by heavy rains,Islamabad,ICT,Rice,-1,slightly_negative,1,1,0,0,0,0.5
+2026-02-01,Government announces subsidy on Onions for low-income households,Mirpur Khas,Unknown,Onions,2,positive,0,0,0,1,0,0.0
+2024-07-25,Wheat rates drop as new crop arrives in Abbottabad markets,Abbottabad,Unknown,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2024-03-15,Flood emergency declared in Balochistan: Onions prices expected to rise,Quetta,Balochistan,Onions,-2,negative,1,0,0,0,1,1.0
+2026-03-16,Transport strike in Islamabad causes 38% spike in vegetable prices,Islamabad,ICT,Cooking Oil,-2,negative,1,1,0,0,0,1.0
+2024-11-30,CPI inflation reaches 22% as food prices continue upward trend,Lahore,Punjab,Rice,-1,slightly_negative,0,0,1,0,0,0.5
+2024-06-14,Pakistan imports Sugar to stabilize domestic prices,Sukkur,Unknown,Sugar,2,positive,0,0,0,1,0,0.0
+2026-01-28,Chicken shortage fears grip Karachi ahead of Ramadan,Karachi,Sindh,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2026-03-07,Petrol price hike to impact transportation costs for Sugar,Swat,Unknown,Sugar,0,neutral,0,0,1,0,0,0.0
+2024-11-25, bumper crop of Eggs predicted this season,Peshawar,KPK,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2025-06-29,Protests erupt in Karachi over rising Potatoes prices,Karachi,Sindh,Potatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-05-05,World Bank warns of food insecurity risk in Punjab,Multan,Punjab,Onions,0,neutral,0,0,0,0,0,0.0
+2024-07-01,Sugar prices fall 27% after government intervention,Sukkur,Unknown,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2024-07-13,Drought conditions threaten Tomatoes yield in Unknown,Turbat,Unknown,Tomatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-11-02,"Heatwave damages Sugar crop, prices may rise",Turbat,Unknown,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2026-02-27,Wheat prices surge 23% in Lahore as supply chain disrupted by heavy rains,Lahore,Punjab,Eggs,-1,slightly_negative,1,1,0,0,0,0.5
+2026-04-08,Government announces subsidy on Rice for low-income households,Quetta,Balochistan,Rice,2,positive,0,0,0,1,0,0.0
+2025-05-27,Onions rates drop as new crop arrives in Multan markets,Multan,Punjab,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-02-15,Flood emergency declared in Balochistan: Milk prices expected to rise,Quetta,Balochistan,Milk,-2,negative,1,0,0,0,1,1.0
+2025-12-30,Transport strike in Lahore causes 18% spike in vegetable prices,Lahore,Punjab,Wheat,-2,negative,1,1,0,0,0,1.0
+2024-02-16,CPI inflation reaches 30% as food prices continue upward trend,Rawalpindi,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2026-04-10,Pakistan imports Tomatoes to stabilize domestic prices,Abbottabad,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2024-01-08,Wheat shortage fears grip Turbat ahead of Ramadan,Turbat,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2025-09-30,Petrol price hike to impact transportation costs for Sugar,Karachi,Sindh,Sugar,0,neutral,0,0,1,0,0,0.0
+2025-04-18, bumper crop of Tomatoes predicted this season,Hyderabad,Sindh,Tomatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-12-30,Protests erupt in Mirpur Khas over rising Cooking Oil prices,Mirpur Khas,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-09-14,World Bank warns of food insecurity risk in Unknown,Swat,Unknown,Chicken,0,neutral,0,0,0,0,0,0.0
+2024-01-15,Rice prices fall 39% after government intervention,Faisalabad,Punjab,Rice,1,slightly_positive,0,0,0,1,0,0.0
+2024-02-08,Drought conditions threaten Milk yield in Unknown,Turbat,Unknown,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2024-05-05,"Heatwave damages Wheat crop, prices may rise",Abbottabad,Unknown,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2025-06-08,Wheat prices surge 21% in Mirpur Khas as supply chain disrupted by heavy rains,Mirpur Khas,Unknown,Milk,-1,slightly_negative,1,1,0,0,0,0.5
+2024-03-07,Government announces subsidy on Milk for low-income households,Peshawar,KPK,Milk,2,positive,0,0,0,1,0,0.0
+2024-02-03,Rice rates drop as new crop arrives in Abbottabad markets,Abbottabad,Unknown,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2025-02-28,Flood emergency declared in Unknown: Chicken prices expected to rise,Gwadar,Unknown,Chicken,-2,negative,1,0,0,0,1,1.0
+2024-11-15,Transport strike in Quetta causes 30% spike in vegetable prices,Quetta,Balochistan,Tomatoes,-2,negative,1,1,0,0,0,1.0
+2025-01-11,CPI inflation reaches 10% as food prices continue upward trend,Lahore,Punjab,Chicken,-1,slightly_negative,0,0,1,0,0,0.5
+2025-12-10,Pakistan imports Onions to stabilize domestic prices,Karachi,Sindh,Onions,2,positive,0,0,0,1,0,0.0
+2026-04-22,Cooking Oil shortage fears grip Multan ahead of Ramadan,Multan,Punjab,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2024-08-30,Petrol price hike to impact transportation costs for Chicken,Gujranwala,Unknown,Chicken,0,neutral,0,0,1,0,0,0.0
+2024-08-10, bumper crop of Chicken predicted this season,Gwadar,Unknown,Chicken,1,slightly_positive,0,0,0,0,0,0.0
+2024-01-04,Protests erupt in Multan over rising Rice prices,Multan,Punjab,Rice,-1,slightly_negative,1,0,0,0,0,0.5
+2025-07-27,World Bank warns of food insecurity risk in Unknown,Gwadar,Unknown,Tomatoes,0,neutral,0,0,0,0,0,0.0
+2025-12-15,Rice prices fall 19% after government intervention,Abbottabad,Unknown,Rice,1,slightly_positive,0,0,0,1,0,0.0
+2025-02-13,Drought conditions threaten Eggs yield in Sindh,Hyderabad,Sindh,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2025-06-15,"Heatwave damages Potatoes crop, prices may rise",Multan,Punjab,Potatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-10-15,Wheat prices surge 30% in Karachi as supply chain disrupted by heavy rains,Karachi,Sindh,Wheat,-1,slightly_negative,1,1,0,0,0,0.5
+2026-05-17,Government announces subsidy on Tomatoes for low-income households,Turbat,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2025-11-20,Sugar rates drop as new crop arrives in Rawalpindi markets,Rawalpindi,Unknown,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2025-10-11,Flood emergency declared in Sindh: Eggs prices expected to rise,Hyderabad,Sindh,Eggs,-2,negative,1,0,0,0,1,1.0
+2024-06-16,Transport strike in Mirpur Khas causes 17% spike in vegetable prices,Mirpur Khas,Unknown,Rice,-2,negative,1,1,0,0,0,1.0
+2025-09-04,CPI inflation reaches 5% as food prices continue upward trend,Lahore,Punjab,Potatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2025-07-03,Pakistan imports Wheat to stabilize domestic prices,Abbottabad,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2026-03-27,Sugar shortage fears grip Faisalabad ahead of Ramadan,Faisalabad,Punjab,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2025-01-10,Petrol price hike to impact transportation costs for Rice,Quetta,Balochistan,Rice,0,neutral,0,0,1,0,0,0.0
+2025-08-10, bumper crop of Milk predicted this season,Sukkur,Unknown,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2025-07-25,Protests erupt in Islamabad over rising Sugar prices,Islamabad,ICT,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-08-16,World Bank warns of food insecurity risk in Unknown,Turbat,Unknown,Chicken,0,neutral,0,0,0,0,0,0.0
+2024-06-13,Sugar prices fall 25% after government intervention,Gujranwala,Unknown,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2025-07-27,Drought conditions threaten Sugar yield in Balochistan,Quetta,Balochistan,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2024-10-22,"Heatwave damages Milk crop, prices may rise",Peshawar,KPK,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2026-03-10,Wheat prices surge 18% in Hyderabad as supply chain disrupted by heavy rains,Hyderabad,Sindh,Cooking Oil,-1,slightly_negative,1,1,0,0,0,0.5
+2025-07-28,Government announces subsidy on Tomatoes for low-income households,Islamabad,ICT,Tomatoes,2,positive,0,0,0,1,0,0.0
+2024-05-24,Wheat rates drop as new crop arrives in Gwadar markets,Gwadar,Unknown,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2026-03-31,Flood emergency declared in Sindh: Cooking Oil prices expected to rise,Karachi,Sindh,Cooking Oil,-2,negative,1,0,0,0,1,1.0
+2025-10-07,Transport strike in Hyderabad causes 10% spike in vegetable prices,Hyderabad,Sindh,Chicken,-2,negative,1,1,0,0,0,1.0
+2025-03-23,CPI inflation reaches 12% as food prices continue upward trend,Islamabad,ICT,Cooking Oil,-1,slightly_negative,0,0,1,0,0,0.5
+2025-02-23,Pakistan imports Wheat to stabilize domestic prices,Peshawar,KPK,Wheat,2,positive,0,0,0,1,0,0.0
+2025-02-14,Tomatoes shortage fears grip Rawalpindi ahead of Ramadan,Rawalpindi,Unknown,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2026-04-13,Petrol price hike to impact transportation costs for Wheat,Faisalabad,Punjab,Wheat,0,neutral,0,0,1,0,0,0.0
+2026-05-14, bumper crop of Onions predicted this season,Swat,Unknown,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2026-03-25,Protests erupt in Multan over rising Tomatoes prices,Multan,Punjab,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2025-10-09,World Bank warns of food insecurity risk in KPK,Peshawar,KPK,Chicken,0,neutral,0,0,0,0,0,0.0
+2025-11-15,Potatoes prices fall 16% after government intervention,Quetta,Balochistan,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2024-10-09,Drought conditions threaten Sugar yield in Punjab,Lahore,Punjab,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2026-04-21,"Heatwave damages Potatoes crop, prices may rise",Quetta,Balochistan,Potatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-12-12,Wheat prices surge 10% in Hyderabad as supply chain disrupted by heavy rains,Hyderabad,Sindh,Tomatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2024-05-20,Government announces subsidy on Eggs for low-income households,Faisalabad,Punjab,Eggs,2,positive,0,0,0,1,0,0.0
+2025-09-14,Rice rates drop as new crop arrives in Hyderabad markets,Hyderabad,Sindh,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2026-03-15,Flood emergency declared in Sindh: Potatoes prices expected to rise,Hyderabad,Sindh,Potatoes,-2,negative,1,0,0,0,1,1.0
+2026-03-09,Transport strike in Hyderabad causes 32% spike in vegetable prices,Hyderabad,Sindh,Eggs,-2,negative,1,1,0,0,0,1.0
+2024-10-22,CPI inflation reaches 33% as food prices continue upward trend,Swat,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2026-02-07,Pakistan imports Tomatoes to stabilize domestic prices,Abbottabad,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2025-09-13,Onions shortage fears grip Gujranwala ahead of Ramadan,Gujranwala,Unknown,Onions,-1,slightly_negative,1,0,0,0,0,0.5
+2024-01-01,Petrol price hike to impact transportation costs for Tomatoes,Peshawar,KPK,Tomatoes,0,neutral,0,0,1,0,0,0.0
+2025-10-22, bumper crop of Tomatoes predicted this season,Gwadar,Unknown,Tomatoes,1,slightly_positive,0,0,0,0,0,0.0
+2025-03-11,Protests erupt in Gwadar over rising Milk prices,Gwadar,Unknown,Milk,-1,slightly_negative,1,0,0,0,0,0.5
+2026-03-13,World Bank warns of food insecurity risk in Unknown,Abbottabad,Unknown,Onions,0,neutral,0,0,0,0,0,0.0
+2025-08-24,Potatoes prices fall 29% after government intervention,Gwadar,Unknown,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2024-07-28,Drought conditions threaten Tomatoes yield in Unknown,Sukkur,Unknown,Tomatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-10-01,"Heatwave damages Rice crop, prices may rise",Sukkur,Unknown,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-01-25,Wheat prices surge 28% in Sukkur as supply chain disrupted by heavy rains,Sukkur,Unknown,Sugar,-1,slightly_negative,1,1,0,0,0,0.5
+2026-05-05,Government announces subsidy on Potatoes for low-income households,Faisalabad,Punjab,Potatoes,2,positive,0,0,0,1,0,0.0
+2024-03-03,Wheat rates drop as new crop arrives in Karachi markets,Karachi,Sindh,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2025-04-13,Flood emergency declared in Unknown: Tomatoes prices expected to rise,Sukkur,Unknown,Tomatoes,-2,negative,1,0,0,0,1,1.0
+2024-03-24,Transport strike in Karachi causes 21% spike in vegetable prices,Karachi,Sindh,Cooking Oil,-2,negative,1,1,0,0,0,1.0
+2024-12-07,CPI inflation reaches 24% as food prices continue upward trend,Abbottabad,Unknown,Wheat,-1,slightly_negative,0,0,1,0,0,0.5
+2026-01-05,Pakistan imports Chicken to stabilize domestic prices,Mirpur Khas,Unknown,Chicken,2,positive,0,0,0,1,0,0.0
+2024-02-01,Cooking Oil shortage fears grip Rawalpindi ahead of Ramadan,Rawalpindi,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2024-05-23,Petrol price hike to impact transportation costs for Wheat,Gujranwala,Unknown,Wheat,0,neutral,0,0,1,0,0,0.0
+2026-02-07, bumper crop of Sugar predicted this season,Hyderabad,Sindh,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2024-04-22,Protests erupt in Gujranwala over rising Sugar prices,Gujranwala,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-09-20,World Bank warns of food insecurity risk in Punjab,Lahore,Punjab,Tomatoes,0,neutral,0,0,0,0,0,0.0
+2026-03-10,Cooking Oil prices fall 7% after government intervention,Rawalpindi,Unknown,Cooking Oil,1,slightly_positive,0,0,0,1,0,0.0
+2024-06-10,Drought conditions threaten Eggs yield in Unknown,Swat,Unknown,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2025-04-20,"Heatwave damages Wheat crop, prices may rise",Mirpur Khas,Unknown,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2024-12-14,Wheat prices surge 11% in Turbat as supply chain disrupted by heavy rains,Turbat,Unknown,Rice,-1,slightly_negative,1,1,0,0,0,0.5
+2025-03-18,Government announces subsidy on Wheat for low-income households,Hyderabad,Sindh,Wheat,2,positive,0,0,0,1,0,0.0
+2024-02-20,Chicken rates drop as new crop arrives in Gwadar markets,Gwadar,Unknown,Chicken,1,slightly_positive,0,0,0,0,0,0.0
+2024-04-05,Flood emergency declared in Sindh: Chicken prices expected to rise,Karachi,Sindh,Chicken,-2,negative,1,0,0,0,1,1.0
+2025-03-27,Transport strike in Hyderabad causes 20% spike in vegetable prices,Hyderabad,Sindh,Chicken,-2,negative,1,1,0,0,0,1.0
+2026-01-04,CPI inflation reaches 25% as food prices continue upward trend,Peshawar,KPK,Onions,-1,slightly_negative,0,0,1,0,0,0.5
+2026-02-13,Pakistan imports Rice to stabilize domestic prices,Faisalabad,Punjab,Rice,2,positive,0,0,0,1,0,0.0
+2025-09-15,Cooking Oil shortage fears grip Karachi ahead of Ramadan,Karachi,Sindh,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-05-28,Petrol price hike to impact transportation costs for Sugar,Rawalpindi,Unknown,Sugar,0,neutral,0,0,1,0,0,0.0
+2025-06-06, bumper crop of Onions predicted this season,Karachi,Sindh,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-04-28,Protests erupt in Swat over rising Rice prices,Swat,Unknown,Rice,-1,slightly_negative,1,0,0,0,0,0.5
+2024-09-12,World Bank warns of food insecurity risk in Unknown,Mirpur Khas,Unknown,Potatoes,0,neutral,0,0,0,0,0,0.0
+2024-02-22,Milk prices fall 38% after government intervention,Gujranwala,Unknown,Milk,1,slightly_positive,0,0,0,1,0,0.0
+2025-12-14,Drought conditions threaten Sugar yield in Unknown,Mirpur Khas,Unknown,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2024-04-24,"Heatwave damages Chicken crop, prices may rise",Gujranwala,Unknown,Chicken,-1,slightly_negative,0,0,0,0,0,0.5
+2024-08-24,Wheat prices surge 6% in Karachi as supply chain disrupted by heavy rains,Karachi,Sindh,Milk,-1,slightly_negative,1,1,0,0,0,0.5
+2024-10-04,Government announces subsidy on Cooking Oil for low-income households,Abbottabad,Unknown,Cooking Oil,2,positive,0,0,0,1,0,0.0
+2025-03-17,Potatoes rates drop as new crop arrives in Sukkur markets,Sukkur,Unknown,Potatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-03-15,Flood emergency declared in Unknown: Rice prices expected to rise,Rawalpindi,Unknown,Rice,-2,negative,1,0,0,0,1,1.0
+2024-02-11,Transport strike in Multan causes 25% spike in vegetable prices,Multan,Punjab,Rice,-2,negative,1,1,0,0,0,1.0
+2025-11-07,CPI inflation reaches 38% as food prices continue upward trend,Peshawar,KPK,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2025-09-20,Pakistan imports Tomatoes to stabilize domestic prices,Abbottabad,Unknown,Tomatoes,2,positive,0,0,0,1,0,0.0
+2026-04-04,Tomatoes shortage fears grip Swat ahead of Ramadan,Swat,Unknown,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-09-24,Petrol price hike to impact transportation costs for Tomatoes,Gwadar,Unknown,Tomatoes,0,neutral,0,0,1,0,0,0.0
+2025-11-15, bumper crop of Milk predicted this season,Rawalpindi,Unknown,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2025-09-25,Protests erupt in Karachi over rising Eggs prices,Karachi,Sindh,Eggs,-1,slightly_negative,1,0,0,0,0,0.5
+2025-11-23,World Bank warns of food insecurity risk in Unknown,Gujranwala,Unknown,Rice,0,neutral,0,0,0,0,0,0.0
+2024-01-29,Sugar prices fall 30% after government intervention,Peshawar,KPK,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2024-07-05,Drought conditions threaten Chicken yield in Balochistan,Quetta,Balochistan,Chicken,-1,slightly_negative,0,0,0,0,0,0.5
+2024-04-07,"Heatwave damages Chicken crop, prices may rise",Faisalabad,Punjab,Chicken,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-09,Wheat prices surge 26% in Faisalabad as supply chain disrupted by heavy rains,Faisalabad,Punjab,Chicken,-1,slightly_negative,1,1,0,0,0,0.5
+2026-01-08,Government announces subsidy on Wheat for low-income households,Hyderabad,Sindh,Wheat,2,positive,0,0,0,1,0,0.0
+2024-07-19,Wheat rates drop as new crop arrives in Peshawar markets,Peshawar,KPK,Wheat,1,slightly_positive,0,0,0,0,0,0.0
+2024-10-22,Flood emergency declared in Unknown: Rice prices expected to rise,Swat,Unknown,Rice,-2,negative,1,0,0,0,1,1.0
+2024-03-01,Transport strike in Karachi causes 29% spike in vegetable prices,Karachi,Sindh,Wheat,-2,negative,1,1,0,0,0,1.0
+2026-03-13,CPI inflation reaches 29% as food prices continue upward trend,Sukkur,Unknown,Chicken,-1,slightly_negative,0,0,1,0,0,0.5
+2026-05-15,Pakistan imports Rice to stabilize domestic prices,Islamabad,ICT,Rice,2,positive,0,0,0,1,0,0.0
+2025-07-22,Sugar shortage fears grip Mirpur Khas ahead of Ramadan,Mirpur Khas,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2025-08-14,Petrol price hike to impact transportation costs for Wheat,Faisalabad,Punjab,Wheat,0,neutral,0,0,1,0,0,0.0
+2025-10-22, bumper crop of Sugar predicted this season,Hyderabad,Sindh,Sugar,1,slightly_positive,0,0,0,0,0,0.0
+2024-07-18,Protests erupt in Karachi over rising Cooking Oil prices,Karachi,Sindh,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-07-24,World Bank warns of food insecurity risk in Unknown,Abbottabad,Unknown,Rice,0,neutral,0,0,0,0,0,0.0
+2024-02-16,Milk prices fall 30% after government intervention,Swat,Unknown,Milk,1,slightly_positive,0,0,0,1,0,0.0
+2025-02-04,Drought conditions threaten Eggs yield in Unknown,Turbat,Unknown,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2024-09-06,"Heatwave damages Eggs crop, prices may rise",Faisalabad,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2024-05-16,Wheat prices surge 11% in Faisalabad as supply chain disrupted by heavy rains,Faisalabad,Punjab,Onions,-1,slightly_negative,1,1,0,0,0,0.5
+2025-08-16,Government announces subsidy on Chicken for low-income households,Islamabad,ICT,Chicken,2,positive,0,0,0,1,0,0.0
+2025-02-05,Potatoes rates drop as new crop arrives in Gwadar markets,Gwadar,Unknown,Potatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-06-07,Flood emergency declared in Unknown: Eggs prices expected to rise,Sukkur,Unknown,Eggs,-2,negative,1,0,0,0,1,1.0
+2024-05-10,Transport strike in Hyderabad causes 38% spike in vegetable prices,Hyderabad,Sindh,Sugar,-2,negative,1,1,0,0,0,1.0
+2024-12-29,CPI inflation reaches 30% as food prices continue upward trend,Quetta,Balochistan,Chicken,-1,slightly_negative,0,0,1,0,0,0.5
+2025-01-31,Pakistan imports Chicken to stabilize domestic prices,Faisalabad,Punjab,Chicken,2,positive,0,0,0,1,0,0.0
+2025-03-01,Wheat shortage fears grip Lahore ahead of Ramadan,Lahore,Punjab,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2025-06-29,Petrol price hike to impact transportation costs for Rice,Mirpur Khas,Unknown,Rice,0,neutral,0,0,1,0,0,0.0
+2024-05-20, bumper crop of Cooking Oil predicted this season,Gujranwala,Unknown,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2025-04-21,Protests erupt in Lahore over rising Sugar prices,Lahore,Punjab,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2025-01-11,World Bank warns of food insecurity risk in Unknown,Gujranwala,Unknown,Onions,0,neutral,0,0,0,0,0,0.0
+2025-01-23,Milk prices fall 24% after government intervention,Swat,Unknown,Milk,1,slightly_positive,0,0,0,1,0,0.0
+2024-05-21,Drought conditions threaten Wheat yield in Sindh,Karachi,Sindh,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2024-10-19,"Heatwave damages Rice crop, prices may rise",Hyderabad,Sindh,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2025-08-07,Wheat prices surge 19% in Abbottabad as supply chain disrupted by heavy rains,Abbottabad,Unknown,Wheat,-1,slightly_negative,1,1,0,0,0,0.5
+2026-03-15,Government announces subsidy on Wheat for low-income households,Gwadar,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2026-03-17,Onions rates drop as new crop arrives in Rawalpindi markets,Rawalpindi,Unknown,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2026-04-24,Flood emergency declared in Sindh: Chicken prices expected to rise,Hyderabad,Sindh,Chicken,-2,negative,1,0,0,0,1,1.0
+2025-07-17,Transport strike in Lahore causes 11% spike in vegetable prices,Lahore,Punjab,Milk,-2,negative,1,1,0,0,0,1.0
+2025-07-28,CPI inflation reaches 24% as food prices continue upward trend,Peshawar,KPK,Chicken,-1,slightly_negative,0,0,1,0,0,0.5
+2024-08-13,Pakistan imports Onions to stabilize domestic prices,Multan,Punjab,Onions,2,positive,0,0,0,1,0,0.0
+2025-05-31,Eggs shortage fears grip Abbottabad ahead of Ramadan,Abbottabad,Unknown,Eggs,-1,slightly_negative,1,0,0,0,0,0.5
+2025-06-04,Petrol price hike to impact transportation costs for Tomatoes,Quetta,Balochistan,Tomatoes,0,neutral,0,0,1,0,0,0.0
+2025-11-20, bumper crop of Potatoes predicted this season,Islamabad,ICT,Potatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-06-08,Protests erupt in Lahore over rising Wheat prices,Lahore,Punjab,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2024-03-29,World Bank warns of food insecurity risk in ICT,Islamabad,ICT,Tomatoes,0,neutral,0,0,0,0,0,0.0
+2024-12-22,Potatoes prices fall 18% after government intervention,Abbottabad,Unknown,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2025-06-24,Drought conditions threaten Milk yield in Punjab,Lahore,Punjab,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2024-11-27,"Heatwave damages Sugar crop, prices may rise",Abbottabad,Unknown,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2024-02-09,Wheat prices surge 19% in Swat as supply chain disrupted by heavy rains,Swat,Unknown,Milk,-1,slightly_negative,1,1,0,0,0,0.5
+2024-08-13,Government announces subsidy on Onions for low-income households,Abbottabad,Unknown,Onions,2,positive,0,0,0,1,0,0.0
+2024-09-07,Tomatoes rates drop as new crop arrives in Hyderabad markets,Hyderabad,Sindh,Tomatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-02-06,Flood emergency declared in Balochistan: Eggs prices expected to rise,Quetta,Balochistan,Eggs,-2,negative,1,0,0,0,1,1.0
+2025-08-15,Transport strike in Mirpur Khas causes 17% spike in vegetable prices,Mirpur Khas,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2024-12-14,CPI inflation reaches 36% as food prices continue upward trend,Lahore,Punjab,Chicken,-1,slightly_negative,0,0,1,0,0,0.5
+2024-02-09,Pakistan imports Eggs to stabilize domestic prices,Islamabad,ICT,Eggs,2,positive,0,0,0,1,0,0.0
+2024-12-01,Wheat shortage fears grip Sukkur ahead of Ramadan,Sukkur,Unknown,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2025-07-10,Petrol price hike to impact transportation costs for Wheat,Hyderabad,Sindh,Wheat,0,neutral,0,0,1,0,0,0.0
+2025-02-25, bumper crop of Onions predicted this season,Abbottabad,Unknown,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2025-07-10,Protests erupt in Mirpur Khas over rising Cooking Oil prices,Mirpur Khas,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-03-01,World Bank warns of food insecurity risk in Unknown,Swat,Unknown,Milk,0,neutral,0,0,0,0,0,0.0
+2025-07-04,Onions prices fall 34% after government intervention,Swat,Unknown,Onions,1,slightly_positive,0,0,0,1,0,0.0
+2025-08-11,Drought conditions threaten Rice yield in Unknown,Gwadar,Unknown,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-02-15,"Heatwave damages Cooking Oil crop, prices may rise",Rawalpindi,Unknown,Cooking Oil,-1,slightly_negative,0,0,0,0,0,0.5
+2024-12-25,Wheat prices surge 21% in Sukkur as supply chain disrupted by heavy rains,Sukkur,Unknown,Wheat,-1,slightly_negative,1,1,0,0,0,0.5
+2025-11-05,Government announces subsidy on Rice for low-income households,Gwadar,Unknown,Rice,2,positive,0,0,0,1,0,0.0
+2025-02-17,Tomatoes rates drop as new crop arrives in Turbat markets,Turbat,Unknown,Tomatoes,1,slightly_positive,0,0,0,0,0,0.0
+2026-04-10,Flood emergency declared in Punjab: Eggs prices expected to rise,Faisalabad,Punjab,Eggs,-2,negative,1,0,0,0,1,1.0
+2024-10-04,Transport strike in Mirpur Khas causes 33% spike in vegetable prices,Mirpur Khas,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2024-11-19,CPI inflation reaches 36% as food prices continue upward trend,Peshawar,KPK,Potatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2025-02-04,Pakistan imports Wheat to stabilize domestic prices,Sukkur,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2025-04-18,Tomatoes shortage fears grip Swat ahead of Ramadan,Swat,Unknown,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-10-11,Petrol price hike to impact transportation costs for Rice,Hyderabad,Sindh,Rice,0,neutral,0,0,1,0,0,0.0
+2025-01-15, bumper crop of Potatoes predicted this season,Mirpur Khas,Unknown,Potatoes,1,slightly_positive,0,0,0,0,0,0.0
+2024-02-02,Protests erupt in Mirpur Khas over rising Cooking Oil prices,Mirpur Khas,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2025-06-21,World Bank warns of food insecurity risk in Punjab,Multan,Punjab,Sugar,0,neutral,0,0,0,0,0,0.0
+2025-05-30,Rice prices fall 33% after government intervention,Lahore,Punjab,Rice,1,slightly_positive,0,0,0,1,0,0.0
+2024-02-08,Drought conditions threaten Sugar yield in Sindh,Karachi,Sindh,Sugar,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-15,"Heatwave damages Cooking Oil crop, prices may rise",Gwadar,Unknown,Cooking Oil,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-24,Wheat prices surge 18% in Peshawar as supply chain disrupted by heavy rains,Peshawar,KPK,Rice,-1,slightly_negative,1,1,0,0,0,0.5
+2026-01-17,Government announces subsidy on Sugar for low-income households,Multan,Punjab,Sugar,2,positive,0,0,0,1,0,0.0
+2026-05-18,Onions rates drop as new crop arrives in Hyderabad markets,Hyderabad,Sindh,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2025-03-28,Flood emergency declared in Unknown: Potatoes prices expected to rise,Sukkur,Unknown,Potatoes,-2,negative,1,0,0,0,1,1.0
+2024-06-10,Transport strike in Islamabad causes 19% spike in vegetable prices,Islamabad,ICT,Wheat,-2,negative,1,1,0,0,0,1.0
+2024-09-27,CPI inflation reaches 29% as food prices continue upward trend,Rawalpindi,Unknown,Sugar,-1,slightly_negative,0,0,1,0,0,0.5
+2025-08-27,Pakistan imports Chicken to stabilize domestic prices,Mirpur Khas,Unknown,Chicken,2,positive,0,0,0,1,0,0.0
+2025-11-16,Chicken shortage fears grip Quetta ahead of Ramadan,Quetta,Balochistan,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2024-12-14,Petrol price hike to impact transportation costs for Potatoes,Lahore,Punjab,Potatoes,0,neutral,0,0,1,0,0,0.0
+2026-04-07, bumper crop of Onions predicted this season,Turbat,Unknown,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2025-06-10,Protests erupt in Swat over rising Sugar prices,Swat,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-08-23,World Bank warns of food insecurity risk in Unknown,Abbottabad,Unknown,Cooking Oil,0,neutral,0,0,0,0,0,0.0
+2025-11-08,Potatoes prices fall 13% after government intervention,Peshawar,KPK,Potatoes,1,slightly_positive,0,0,0,1,0,0.0
+2025-05-15,Drought conditions threaten Milk yield in Unknown,Turbat,Unknown,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-04,"Heatwave damages Rice crop, prices may rise",Quetta,Balochistan,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2026-02-27,Wheat prices surge 12% in Rawalpindi as supply chain disrupted by heavy rains,Rawalpindi,Unknown,Wheat,-1,slightly_negative,1,1,0,0,0,0.5
+2025-06-27,Government announces subsidy on Rice for low-income households,Lahore,Punjab,Rice,2,positive,0,0,0,1,0,0.0
+2024-04-11,Milk rates drop as new crop arrives in Sukkur markets,Sukkur,Unknown,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2025-11-21,Flood emergency declared in Unknown: Chicken prices expected to rise,Abbottabad,Unknown,Chicken,-2,negative,1,0,0,0,1,1.0
+2025-08-10,Transport strike in Hyderabad causes 21% spike in vegetable prices,Hyderabad,Sindh,Milk,-2,negative,1,1,0,0,0,1.0
+2025-12-14,CPI inflation reaches 26% as food prices continue upward trend,Abbottabad,Unknown,Tomatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2024-08-12,Pakistan imports Rice to stabilize domestic prices,Hyderabad,Sindh,Rice,2,positive,0,0,0,1,0,0.0
+2025-08-11,Milk shortage fears grip Karachi ahead of Ramadan,Karachi,Sindh,Milk,-1,slightly_negative,1,0,0,0,0,0.5
+2024-07-12,Petrol price hike to impact transportation costs for Eggs,Peshawar,KPK,Eggs,0,neutral,0,0,1,0,0,0.0
+2025-11-16, bumper crop of Cooking Oil predicted this season,Multan,Punjab,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2024-04-15,Protests erupt in Swat over rising Rice prices,Swat,Unknown,Rice,-1,slightly_negative,1,0,0,0,0,0.5
+2025-09-26,World Bank warns of food insecurity risk in Punjab,Faisalabad,Punjab,Wheat,0,neutral,0,0,0,0,0,0.0
+2024-03-13,Milk prices fall 10% after government intervention,Multan,Punjab,Milk,1,slightly_positive,0,0,0,1,0,0.0
+2026-05-09,Drought conditions threaten Milk yield in Punjab,Faisalabad,Punjab,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-24,"Heatwave damages Potatoes crop, prices may rise",Gujranwala,Unknown,Potatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2024-11-09,Wheat prices surge 10% in Turbat as supply chain disrupted by heavy rains,Turbat,Unknown,Potatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2026-03-19,Government announces subsidy on Eggs for low-income households,Multan,Punjab,Eggs,2,positive,0,0,0,1,0,0.0
+2024-01-12,Eggs rates drop as new crop arrives in Mirpur Khas markets,Mirpur Khas,Unknown,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2026-01-19,Flood emergency declared in Punjab: Milk prices expected to rise,Faisalabad,Punjab,Milk,-2,negative,1,0,0,0,1,1.0
+2025-09-22,Transport strike in Peshawar causes 33% spike in vegetable prices,Peshawar,KPK,Chicken,-2,negative,1,1,0,0,0,1.0
+2026-03-22,CPI inflation reaches 36% as food prices continue upward trend,Quetta,Balochistan,Cooking Oil,-1,slightly_negative,0,0,1,0,0,0.5
+2025-10-23,Pakistan imports Tomatoes to stabilize domestic prices,Lahore,Punjab,Tomatoes,2,positive,0,0,0,1,0,0.0
+2026-01-24,Chicken shortage fears grip Quetta ahead of Ramadan,Quetta,Balochistan,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2024-11-27,Petrol price hike to impact transportation costs for Tomatoes,Islamabad,ICT,Tomatoes,0,neutral,0,0,1,0,0,0.0
+2024-01-24, bumper crop of Onions predicted this season,Karachi,Sindh,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2025-06-15,Protests erupt in Peshawar over rising Onions prices,Peshawar,KPK,Onions,-1,slightly_negative,1,0,0,0,0,0.5
+2025-02-23,World Bank warns of food insecurity risk in Unknown,Mirpur Khas,Unknown,Chicken,0,neutral,0,0,0,0,0,0.0
+2025-05-26,Onions prices fall 38% after government intervention,Swat,Unknown,Onions,1,slightly_positive,0,0,0,1,0,0.0
+2026-02-12,Drought conditions threaten Rice yield in KPK,Peshawar,KPK,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-08-24,"Heatwave damages Eggs crop, prices may rise",Faisalabad,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2026-01-06,Wheat prices surge 25% in Lahore as supply chain disrupted by heavy rains,Lahore,Punjab,Chicken,-1,slightly_negative,1,1,0,0,0,0.5
+2025-08-21,Government announces subsidy on Eggs for low-income households,Islamabad,ICT,Eggs,2,positive,0,0,0,1,0,0.0
+2025-07-06,Rice rates drop as new crop arrives in Swat markets,Swat,Unknown,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2024-03-24,Flood emergency declared in Unknown: Tomatoes prices expected to rise,Gujranwala,Unknown,Tomatoes,-2,negative,1,0,0,0,1,1.0
+2024-05-24,Transport strike in Lahore causes 10% spike in vegetable prices,Lahore,Punjab,Cooking Oil,-2,negative,1,1,0,0,0,1.0
+2024-06-11,CPI inflation reaches 32% as food prices continue upward trend,Sukkur,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2024-10-29,Pakistan imports Onions to stabilize domestic prices,Quetta,Balochistan,Onions,2,positive,0,0,0,1,0,0.0
+2024-09-26,Eggs shortage fears grip Gwadar ahead of Ramadan,Gwadar,Unknown,Eggs,-1,slightly_negative,1,0,0,0,0,0.5
+2026-04-23,Petrol price hike to impact transportation costs for Eggs,Turbat,Unknown,Eggs,0,neutral,0,0,1,0,0,0.0
+2024-05-12, bumper crop of Milk predicted this season,Gujranwala,Unknown,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2024-11-08,Protests erupt in Peshawar over rising Chicken prices,Peshawar,KPK,Chicken,-1,slightly_negative,1,0,0,0,0,0.5
+2024-04-16,World Bank warns of food insecurity risk in Unknown,Turbat,Unknown,Tomatoes,0,neutral,0,0,0,0,0,0.0
+2024-06-13,Onions prices fall 16% after government intervention,Quetta,Balochistan,Onions,1,slightly_positive,0,0,0,1,0,0.0
+2025-12-19,Drought conditions threaten Wheat yield in Sindh,Karachi,Sindh,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2025-05-25,"Heatwave damages Potatoes crop, prices may rise",Multan,Punjab,Potatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2026-03-07,Wheat prices surge 30% in Quetta as supply chain disrupted by heavy rains,Quetta,Balochistan,Potatoes,-1,slightly_negative,1,1,0,0,0,0.5
+2025-04-29,Government announces subsidy on Cooking Oil for low-income households,Karachi,Sindh,Cooking Oil,2,positive,0,0,0,1,0,0.0
+2025-11-21,Onions rates drop as new crop arrives in Quetta markets,Quetta,Balochistan,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-08-29,Flood emergency declared in Unknown: Eggs prices expected to rise,Gujranwala,Unknown,Eggs,-2,negative,1,0,0,0,1,1.0
+2024-11-01,Transport strike in Hyderabad causes 29% spike in vegetable prices,Hyderabad,Sindh,Rice,-2,negative,1,1,0,0,0,1.0
+2025-03-02,CPI inflation reaches 35% as food prices continue upward trend,Rawalpindi,Unknown,Milk,-1,slightly_negative,0,0,1,0,0,0.5
+2025-01-18,Pakistan imports Cooking Oil to stabilize domestic prices,Lahore,Punjab,Cooking Oil,2,positive,0,0,0,1,0,0.0
+2026-01-15,Potatoes shortage fears grip Gujranwala ahead of Ramadan,Gujranwala,Unknown,Potatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-12-06,Petrol price hike to impact transportation costs for Cooking Oil,Mirpur Khas,Unknown,Cooking Oil,0,neutral,0,0,1,0,0,0.0
+2025-10-30, bumper crop of Cooking Oil predicted this season,Karachi,Sindh,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2024-03-26,Protests erupt in Turbat over rising Tomatoes prices,Turbat,Unknown,Tomatoes,-1,slightly_negative,1,0,0,0,0,0.5
+2024-04-28,World Bank warns of food insecurity risk in Unknown,Gwadar,Unknown,Rice,0,neutral,0,0,0,0,0,0.0
+2024-04-23,Eggs prices fall 34% after government intervention,Swat,Unknown,Eggs,1,slightly_positive,0,0,0,1,0,0.0
+2026-01-13,Drought conditions threaten Wheat yield in Punjab,Lahore,Punjab,Wheat,-1,slightly_negative,0,0,0,0,0,0.5
+2026-03-11,"Heatwave damages Chicken crop, prices may rise",Karachi,Sindh,Chicken,-1,slightly_negative,0,0,0,0,0,0.5
+2025-10-15,Wheat prices surge 35% in Karachi as supply chain disrupted by heavy rains,Karachi,Sindh,Sugar,-1,slightly_negative,1,1,0,0,0,0.5
+2024-08-07,Government announces subsidy on Onions for low-income households,Quetta,Balochistan,Onions,2,positive,0,0,0,1,0,0.0
+2025-07-28,Rice rates drop as new crop arrives in Lahore markets,Lahore,Punjab,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2025-08-07,Flood emergency declared in Unknown: Wheat prices expected to rise,Abbottabad,Unknown,Wheat,-2,negative,1,0,0,0,1,1.0
+2024-11-19,Transport strike in Quetta causes 15% spike in vegetable prices,Quetta,Balochistan,Milk,-2,negative,1,1,0,0,0,1.0
+2024-01-19,CPI inflation reaches 8% as food prices continue upward trend,Lahore,Punjab,Tomatoes,-1,slightly_negative,0,0,1,0,0,0.5
+2024-10-05,Pakistan imports Rice to stabilize domestic prices,Multan,Punjab,Rice,2,positive,0,0,0,1,0,0.0
+2026-04-01,Wheat shortage fears grip Islamabad ahead of Ramadan,Islamabad,ICT,Wheat,-1,slightly_negative,1,0,0,0,0,0.5
+2024-03-05,Petrol price hike to impact transportation costs for Milk,Faisalabad,Punjab,Milk,0,neutral,0,0,1,0,0,0.0
+2024-05-22, bumper crop of Eggs predicted this season,Mirpur Khas,Unknown,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2025-02-20,Protests erupt in Quetta over rising Sugar prices,Quetta,Balochistan,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-09-23,World Bank warns of food insecurity risk in Sindh,Karachi,Sindh,Wheat,0,neutral,0,0,0,0,0,0.0
+2026-04-21,Chicken prices fall 18% after government intervention,Islamabad,ICT,Chicken,1,slightly_positive,0,0,0,1,0,0.0
+2026-03-04,Drought conditions threaten Milk yield in Punjab,Lahore,Punjab,Milk,-1,slightly_negative,0,0,0,0,0,0.5
+2024-08-08,"Heatwave damages Rice crop, prices may rise",Hyderabad,Sindh,Rice,-1,slightly_negative,0,0,0,0,0,0.5
+2024-05-12,Wheat prices surge 16% in Swat as supply chain disrupted by heavy rains,Swat,Unknown,Milk,-1,slightly_negative,1,1,0,0,0,0.5
+2024-02-12,Government announces subsidy on Onions for low-income households,Lahore,Punjab,Onions,2,positive,0,0,0,1,0,0.0
+2026-03-24,Cooking Oil rates drop as new crop arrives in Turbat markets,Turbat,Unknown,Cooking Oil,1,slightly_positive,0,0,0,0,0,0.0
+2024-12-01,Flood emergency declared in Punjab: Onions prices expected to rise,Lahore,Punjab,Onions,-2,negative,1,0,0,0,1,1.0
+2026-03-03,Transport strike in Gwadar causes 19% spike in vegetable prices,Gwadar,Unknown,Onions,-2,negative,1,1,0,0,0,1.0
+2024-05-20,CPI inflation reaches 19% as food prices continue upward trend,Peshawar,KPK,Sugar,-1,slightly_negative,0,0,1,0,0,0.5
+2025-01-07,Pakistan imports Sugar to stabilize domestic prices,Multan,Punjab,Sugar,2,positive,0,0,0,1,0,0.0
+2025-02-23,Sugar shortage fears grip Peshawar ahead of Ramadan,Peshawar,KPK,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2025-08-11,Petrol price hike to impact transportation costs for Rice,Gujranwala,Unknown,Rice,0,neutral,0,0,1,0,0,0.0
+2024-12-15, bumper crop of Eggs predicted this season,Peshawar,KPK,Eggs,1,slightly_positive,0,0,0,0,0,0.0
+2024-02-08,Protests erupt in Sukkur over rising Cooking Oil prices,Sukkur,Unknown,Cooking Oil,-1,slightly_negative,1,0,0,0,0,0.5
+2026-02-13,World Bank warns of food insecurity risk in Unknown,Rawalpindi,Unknown,Cooking Oil,0,neutral,0,0,0,0,0,0.0
+2024-04-27,Wheat prices fall 17% after government intervention,Multan,Punjab,Wheat,1,slightly_positive,0,0,0,1,0,0.0
+2024-01-26,Drought conditions threaten Tomatoes yield in Balochistan,Quetta,Balochistan,Tomatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-09-24,"Heatwave damages Eggs crop, prices may rise",Abbottabad,Unknown,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2024-05-31,Wheat prices surge 12% in Rawalpindi as supply chain disrupted by heavy rains,Rawalpindi,Unknown,Eggs,-1,slightly_negative,1,1,0,0,0,0.5
+2024-10-19,Government announces subsidy on Wheat for low-income households,Turbat,Unknown,Wheat,2,positive,0,0,0,1,0,0.0
+2025-06-14,Rice rates drop as new crop arrives in Peshawar markets,Peshawar,KPK,Rice,1,slightly_positive,0,0,0,0,0,0.0
+2024-05-25,Flood emergency declared in KPK: Cooking Oil prices expected to rise,Peshawar,KPK,Cooking Oil,-2,negative,1,0,0,0,1,1.0
+2025-03-14,Transport strike in Islamabad causes 14% spike in vegetable prices,Islamabad,ICT,Potatoes,-2,negative,1,1,0,0,0,1.0
+2025-11-03,CPI inflation reaches 39% as food prices continue upward trend,Lahore,Punjab,Onions,-1,slightly_negative,0,0,1,0,0,0.5
+2025-03-07,Pakistan imports Onions to stabilize domestic prices,Faisalabad,Punjab,Onions,2,positive,0,0,0,1,0,0.0
+2024-06-08,Sugar shortage fears grip Quetta ahead of Ramadan,Quetta,Balochistan,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-03-17,Petrol price hike to impact transportation costs for Eggs,Sukkur,Unknown,Eggs,0,neutral,0,0,1,0,0,0.0
+2026-02-08, bumper crop of Milk predicted this season,Rawalpindi,Unknown,Milk,1,slightly_positive,0,0,0,0,0,0.0
+2025-10-19,Protests erupt in Turbat over rising Sugar prices,Turbat,Unknown,Sugar,-1,slightly_negative,1,0,0,0,0,0.5
+2024-10-06,World Bank warns of food insecurity risk in ICT,Islamabad,ICT,Eggs,0,neutral,0,0,0,0,0,0.0
+2024-08-05,Sugar prices fall 8% after government intervention,Mirpur Khas,Unknown,Sugar,1,slightly_positive,0,0,0,1,0,0.0
+2025-09-12,Drought conditions threaten Eggs yield in Punjab,Multan,Punjab,Eggs,-1,slightly_negative,0,0,0,0,0,0.5
+2024-03-13,"Heatwave damages Potatoes crop, prices may rise",Gujranwala,Unknown,Potatoes,-1,slightly_negative,0,0,0,0,0,0.5
+2025-02-28,Wheat prices surge 10% in Hyderabad as supply chain disrupted by heavy rains,Hyderabad,Sindh,Wheat,-1,slightly_negative,1,1,0,0,0,0.5
+2026-04-07,Government announces subsidy on Potatoes for low-income households,Faisalabad,Punjab,Potatoes,2,positive,0,0,0,1,0,0.0
+2024-06-08,Onions rates drop as new crop arrives in Lahore markets,Lahore,Punjab,Onions,1,slightly_positive,0,0,0,0,0,0.0
+2024-03-07,Flood emergency declared in Balochistan: Chicken prices expected to rise,Quetta,Balochistan,Chicken,-2,negative,1,0,0,0,1,1.0
+2024-12-07,Transport strike in Multan causes 7% spike in vegetable prices,Multan,Punjab,Eggs,-2,negative,1,1,0,0,0,1.0

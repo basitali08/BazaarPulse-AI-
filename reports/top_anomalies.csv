@@ -1,0 +1,11 @@
+date,city,commodity,price_pkr,pct_change_1w,anomaly_type
+2025-08-03,Faisalabad,Tomatoes,64.82,53.820598006644495,statistical_anomaly|isolation_forest
+2022-08-07,Mirpur Khas,Tomatoes,61.69,53.19096101316114,statistical_anomaly|isolation_forest
+2023-08-06,Swat,Tomatoes,70.82,52.99200691294015,statistical_anomaly|isolation_forest
+2023-08-06,Gwadar,Tomatoes,71.69,51.34051087185982,statistical_anomaly|isolation_forest
+2022-07-03,Turbat,Onions,47.42,45.37093807480075,statistical_anomaly|isolation_forest
+2025-07-06,Swat,Tomatoes,52.07,44.67907752153375,statistical_anomaly|isolation_forest
+2022-08-07,Multan,Tomatoes,66.54,43.374272786037515,statistical_anomaly|isolation_forest
+2023-04-02,Sukkur,Rice,164.53,43.24394915549365,statistical_anomaly|isolation_forest
+2025-07-06,Faisalabad,Tomatoes,51.49,41.10715264456015,statistical_anomaly|isolation_forest
+2025-07-06,Multan,Tomatoes,49.76,40.72398190045248,statistical_anomaly|isolation_forest
